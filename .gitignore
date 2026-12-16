@@ -1,0 +1,11 @@
+# 本地构建产物 / 备份
+*.blend1
+__pycache__/
+*.pyc
+.DS_Store
+
+# 大型二进制资产（可用 docs/Sculta-建模插件接入说明.md 中的管线重新生成）
+模型/**/*.glb
+模型/**/*.blend
+模型/**/*.png
+模型/**/*.svg
